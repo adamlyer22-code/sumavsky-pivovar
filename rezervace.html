@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <title>Rezervace - Šumavský pivovar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Šumavský pivovar</h1>
+</header>
+
+<nav>
+  <a href="index.html">Úvod</a>
+  <a href="pivovar.html">Pivovar</a>
+  <a href="restaurace.html">Restaurace</a>
+  <a href="ubytovani.html">Ubytování</a>
+  <a href="pujcovna.html">Půjčovna kol</a>
+  <a href="rezervace.html">Rezervace</a>
+</nav>
+
+<main>
+  <h2>Rezervace pokoje</h2>
+  <p>Vyplňte prosím formulář níže. Rezervace není hned závazná – do 24 hodin vám pošleme e-mail, ve kterém potvrdíme, jestli je pokoj volný, a pošleme celkovou cenu.</p>
+  <p>Pokud chcete rezervovat na delší dobu nebo pro větší skupinu, raději nám zavolejte na +420 123 456 789.</p>
+
+  <form onsubmit="alert('Děkujeme za rezervaci! Brzy se vám ozveme.'); return false;">
+    <label>Jméno a příjmení:</label>
+    <input type="text" required>
+
+    <label>E-mail:</label>
+    <input type="email" required>
+
+    <label>Telefon:</label>
+    <input type="tel">
+
+    <label>Datum příjezdu:</label>
+    <input type="date" required>
+
+    <label>Datum odjezdu:</label>
+    <input type="date" required>
+
+    <label>Typ pokoje:</label>
+    <select>
+      <option>Jednolůžkový pokoj</option>
+      <option>Dvoulůžkový pokoj</option>
+      <option>Rodinný pokoj</option>
+    </select>
+
+    <label>Počet osob:</label>
+    <input type="number" min="1" max="4" value="2">
+
+    <label>Poznámka (např. přistýlka, pes, pozdní příjezd):</label>
+    <textarea rows="4"></textarea>
+
+    <button type="submit">Odeslat rezervaci</button>
+  </form>
+</main>
+
+<footer>
+  <p>Šumavský pivovar | Tel: +420 123 456 789 | E-mail: info@sumavskypivovar.cz</p>
+  <p>Náměstí 1, 341 92 Kašperské Hory</p>
+</footer>
+
+</body>
+</html>
